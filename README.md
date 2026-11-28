@@ -12,7 +12,7 @@
 
 Er. Rishabh Aryan and Manimozhi I (2026). "Explainable AI for Wind Speed Forecasting: SHAP and LIME Interpretability of the CNN–BiLSTM–Attention Model on Real-World Indian Wind Farm Data." *Journal of African Development (JAD)*.
 
-**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
 
 ## Method · 方法
 
