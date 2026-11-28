@@ -12,6 +12,8 @@
 
 Er. Rishabh Aryan and Manimozhi I (2026). "Explainable AI for Wind Speed Forecasting: SHAP and LIME Interpretability of the CNN–BiLSTM–Attention Model on Real-World Indian Wind Farm Data." *Journal of African Development (JAD)*.
 
+**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+
 ## Method · 方法
 
 **CNN–BiLSTM–Attention with SHAP and LIME** is the reference implementation of my paper on an **explainable AI (XAI) method for wind speed forecasting**: a Conv1D–BiLSTM network with soft attention forecasts the next hour, and SHAP, LIME and the attention weights are compared to show which past hours drive each forecast. The paper proposes checking whether three different explanation methods (SHAP, LIME and attention) agree on which lags matter, so that grid operators can trust a deep wind forecaster.
